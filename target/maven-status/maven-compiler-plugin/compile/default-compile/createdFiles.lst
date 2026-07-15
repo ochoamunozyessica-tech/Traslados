@@ -1,0 +1,14 @@
+modelo\Almacenes.class
+vista\FrmProductos.class
+vista\Login.class
+util\ConexionBD.class
+vista\Inicio.class
+dao\AlmacenesDAO.class
+vista\MenuPrincipal.class
+vista\PruebaConexion.class
+modelo\Producto.class
+dao\UsuarioDAO.class
+dao\ProductoDAO.class
+vista\PruebaProducto.class
+modelo\Usuario.class
+modelo\Traslado.class
